@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/sbktckp/NexElite?style=flat-square" alt="last commit" />
+  <img src="https://img.shields.io/github/last-commit/sbktckp/NexElite_old?style=flat-square" alt="last commit" />
 </p>
 
 ---
@@ -128,8 +128,8 @@ Two files carry the weight. `lib/site.ts` is deliberately the one place `SITE_UR
 ### BROADCASTING LOCALLY
 
 ```bash
-git clone https://github.com/sbktckp/NexElite.git
-cd NexElite
+git clone https://github.com/sbktckp/NexElite_old.git
+cd NexElite_old
 npm install
 npm run dev
 ```
